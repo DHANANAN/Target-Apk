@@ -1,0 +1,21 @@
+# Build artifacts
+**/build/
+**/.gradle/
+**/local.properties
+
+# Signing keys (keep on dev machine only)
+**/release-key.jks
+**/*.jks
+**/keystore.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase config — must be supplied by deployer
+**/google-services.json
